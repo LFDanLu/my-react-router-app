@@ -7,4 +7,7 @@ export default defineConfig({
   resolve: {
     tsconfigPaths: true,
   },
+  html: {
+    cspNonce: 'gwaegawegawg'
+  }
 });
