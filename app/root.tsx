@@ -33,9 +33,10 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <Links />
       </head>
       <body>
+        <div>galwjenglawneglkawne</div>
         {children}
         <ScrollRestoration />
-        <Scripts />
+        <Scripts nonce="test_nonce" />
       </body>
     </html>
   );
